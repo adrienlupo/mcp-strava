@@ -117,6 +117,16 @@ dist
 # Finder (MacOS)
 .DS_Store
 
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+
 # Strava MCP specific
 data/tokens.json
 dist/*.map
